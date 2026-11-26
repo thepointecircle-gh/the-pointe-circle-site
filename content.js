@@ -8,7 +8,7 @@
    Open admin.html (in this same folder) instead — it gives you simple
    forms and upload buttons, and it writes this file for you.
 
-   Last saved by admin.html: 9/23/2026, 2:16:19 AM
+   Last saved by admin.html: 11/26/2026, 3:25:18 AM
    ════════════════════════════════════════════════════════════════════ */
 window.SITE_CONTENT = {
   "leadership": [
@@ -57,7 +57,15 @@ window.SITE_CONTENT = {
       "name": "Emma Peng",
       "role": "Director of Communication",
       "bio": "",
-      "photo": "images/officer-2-photo.jpeg",
+      "photo": "images/officer-3-photo.jpg",
+      "emoji": "🎀"
+    },
+    {
+      "id": "leadership-1795688131707",
+      "name": "Coye Miao",
+      "role": "Director of Web & Technology",
+      "bio": "",
+      "photo": "images/leadership-1795688131707-photo.jpg",
       "emoji": "🎀"
     }
   ],
@@ -80,34 +88,34 @@ window.SITE_CONTENT = {
     },
     {
       "id": "m3",
-      "name": "",
+      "name": "Angela Fei ",
       "role": "Member",
       "bio": "",
-      "photo": "",
+      "photo": "images/m3-photo.jpg",
       "emoji": "🩰"
     },
     {
       "id": "m4",
-      "name": "",
+      "name": "Cally Miao",
       "role": "Member",
       "bio": "",
-      "photo": "",
-      "emoji": "🩰"
-    },
-    {
-      "id": "m5",
-      "name": "",
-      "role": "Member",
-      "bio": "",
-      "photo": "",
+      "photo": "images/m4-photo.jpg",
       "emoji": "🩰"
     },
     {
       "id": "m6",
-      "name": "",
+      "name": "Sage Hansen",
       "role": "Member",
       "bio": "",
-      "photo": "",
+      "photo": "images/m6-photo.jpg",
+      "emoji": "🩰"
+    },
+    {
+      "id": "members-1795689303043",
+      "name": "Karen Walker",
+      "role": "Member",
+      "bio": "",
+      "photo": "images/members-1795689303043-photo.jpg",
       "emoji": "🩰"
     }
   ],
@@ -224,6 +232,23 @@ window.SITE_CONTENT = {
       "eventEndTime": "16:00",
       "archiveCategory": "storytime",
       "submitPhotosUrl": ""
+    },
+    {
+      "id": "upcoming-1795689466030",
+      "title": "3rd Annual Christmas Performance at The Ronald McDonald House San Diego ",
+      "dateText": "November 28, 2026 · 6:00 PM",
+      "location": "The Ronald McDonald House, 2929 Children's Way, San Diego, CA 92123",
+      "details": "We are honored to return to the Ronald McDonald House of San Diego this Saturday, November 28th, at 6:00 PM for The Pointe Circle’s 3rd Annual Christmas Performance.\n\n​Sharing the joy and magic of the performing arts with the patients and families staying here has become one of our most cherished traditions. This year, we are excited to bring ballet, Chinese dance, contemporary, choir, piano, and singing to our audience. 🩰🎶🎹",
+      "gformUrl": "https://forms.gle/t8TNiEZpMa2h6Dxk9",
+      "musicFormUrl": "",
+      "flyer": "flyers/upcoming-1795689466030-flyer.jpg",
+      "photos": [],
+      "youtube": "",
+      "archiveDate": "2026-11-28",
+      "eventTime": "18:00",
+      "eventEndTime": "",
+      "archiveCategory": "ronald",
+      "submitPhotosUrl": ""
     }
   ],
   "pastActivities": {
@@ -276,6 +301,26 @@ window.SITE_CONTENT = {
             "images/storytime-ev-1789255182969-photo-2.jpg",
             "images/storytime-ev-1789255182969-photo-3.jpg",
             "images/storytime-ev-1789255182969-photo-4.jpg"
+          ],
+          "youtube": "",
+          "submitPhotosUrl": ""
+        },
+        {
+          "id": "storytime-ev-1795691725399",
+          "title": "Ballerina Storytime at Racho Bernardo Library",
+          "date": "Oct. 2, 2026",
+          "location": "Racho Bernardo Branch Library, 17110 Bernardo Center Dr, San Diego, CA 92128",
+          "notes": "On Friday, October 2nd, The Pointe Circle was thrilled to host another session of a Ballerina Story time at the Rancho Bernardo Library!\nWe welcomed children aged 2-6 and their parents to join us in an afternoon filled with storytelling and ballet. It was truly heartwarming to share the space with young participants so eager to learn more about ballet.\nWe are so grateful for the opportunity to engage with these young people and inspire the next generations of dancers, and we look forward to more magical afternoons together!",
+          "flyer": "flyers/storytime-ev-1795691725399-flyer.jpg",
+          "photos": [
+            "images/storytime-ev-1795691725399-photo-1795692309985.jpg",
+            "images/storytime-ev-1795691725399-photo-1795692309986.jpg",
+            "images/storytime-ev-1795691725399-photo-1795692309987.jpg",
+            "images/storytime-ev-1795691725399-photo-1795692309988.jpg",
+            "images/storytime-ev-1795691725399-photo-1795692309989.jpg",
+            "images/storytime-ev-1795691725399-photo-1795692309990.jpg",
+            "images/storytime-ev-1795691725399-photo-1795692309991.jpg",
+            "images/storytime-ev-1795691725399-photo-1795692309992.jpg"
           ],
           "youtube": "",
           "submitPhotosUrl": ""
@@ -341,7 +386,30 @@ window.SITE_CONTENT = {
     "communityPartnerships": {
       "label": "🤝 Community Partnerships",
       "description": "We collaborate with fellow arts groups, nonprofits, schools, and cultural organizations to co-create performances and events. By joining forces, we amplify our reach and bring the joy of dance to more corners of the community.",
-      "events": []
+      "events": [
+        {
+          "id": "storytime-ev-1795690839494",
+          "title": "Mid-Autumn Festival at the Rancho Bernardo Branch Library",
+          "date": "Sept. 29, 2026",
+          "location": "Rancho Bernardo Branch Library, 17110 Bernardo Center Dr, San Diego, CA 92128",
+          "notes": "In collaboration with The Hong Konger Club,  we had such an amazing time celebrating the Mid-Autumn Festival at the Rancho Bernardo Branch Library on September 29th.\n\nWe really enjoyed spending the evening with the welcoming and supportive audience through snacks and crafts, in addition to our music and dance performances. We are so grateful for this opportunity to share culture and spread the performing arts!",
+          "flyer": "flyers/storytime-ev-1795690839494-flyer.jpg",
+          "photos": [
+            "images/storytime-ev-1795690839494-photo-1795691629825.jpg",
+            "images/storytime-ev-1795690839494-photo-1795691629826.jpg",
+            "images/storytime-ev-1795690839494-photo-1795691629827.jpg",
+            "images/storytime-ev-1795690839494-photo-1795691629828.jpg",
+            "images/storytime-ev-1795690839494-photo-1795691629829.jpg",
+            "images/storytime-ev-1795690839494-photo-1795691629830.jpg",
+            "images/storytime-ev-1795690839494-photo-1795691629831.jpg",
+            "images/storytime-ev-1795690839494-photo-1795691629832.jpg",
+            "images/storytime-ev-1795690839494-photo-1795691629833.jpg",
+            "images/storytime-ev-1795690839494-photo-1795691629834.jpg"
+          ],
+          "youtube": "",
+          "submitPhotosUrl": ""
+        }
+      ]
     },
     "communityPerformance": {
       "label": "🎭 Community Performance",
@@ -390,7 +458,8 @@ window.SITE_CONTENT = {
     "handbookUrl": "https://docs.google.com/document/d/1C74O-Y7ug9zKwPb5gT0hldKfsEqHrYdhRSr7qyfHtAY/edit?usp=sharing",
     "liabilityWaiverUrl": "https://docs.google.com/document/d/18u1wCBvOchntUn8px6vjBnhTJp-A8xi8EXOIeeK7bPY/edit?usp=sharing",
     "photoReleaseUrl": "https://docs.google.com/document/d/1yVXDZfUtn1q9HZYnoNwDPrPsnJD0pvOEdelkVqXQzzI/edit?usp=sharing",
-    "submitScriptUrl": ""
+    "submitScriptUrl": "",
+    "tshirtFormUrl": ""
   },
   "faqs": [
     {

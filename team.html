@@ -422,12 +422,24 @@
     var ps = window.SITE_CONTENT && window.SITE_CONTENT.pageSettings;
     var vid = document.getElementById('teamHeaderVideo');
     if (ps && ps.teamHeaderVideo && vid) {
-      vid.querySelector('source').src = ps.teamHeaderVideo;
-      vid.load();
+      var src = vid.querySelector('source');
+      var needsLoad = src.src !== ps.teamHeaderVideo &&
+                      !src.src.endsWith('/' + ps.teamHeaderVideo);
+      if (needsLoad) {
+        src.src = ps.teamHeaderVideo;
+        vid.load();
+      }
       vid.style.display = '';
-      // load() interrupts native autoplay in Edge/Chromium — restart playback explicitly
-      var p = vid.play();
-      if (p && p.catch) { p.catch(function(){}); }
+      // Play explicitly — needed on Edge (which is stricter about autoplay timing)
+      function tryPlay() {
+        var p = vid.play();
+        if (p && p.catch) p.catch(function(){});
+      }
+      if (vid.readyState >= 3) {
+        tryPlay();
+      } else {
+        vid.addEventListener('canplay', tryPlay, { once: true });
+      }
     } else if (ps && ps.teamHeaderImage && vid) {
       // Image header: swap video for an img
       vid.style.display = 'none';
